@@ -1,24 +1,30 @@
-# Ahmed Adil B. Mohamed — Software Engineer
+# Ahmed Adil Badawi (AAB.) — Software Engineer
 
-Software Engineering graduate of Üsküdar University (July 2026), based in Doha, Qatar. GPA **3.16/4.00**; recipient of a **Certificate of Honor (2025–26)**. Trilingual in Arabic, English, and Turkish.
+Software Engineering graduate of Üsküdar University (July 2026), based in Doha, Qatar. GPA **3.16/4.00**; received a **Certificate of Honor (2025–26)**. Trilingual in Arabic, English, and Turkish.
 
 I build backend services, cloud infrastructure, data pipelines, and ML-enabled applications. My experience includes production REST APIs, AWS infrastructure, PostgreSQL data models, and full-stack product delivery.
 
+## Pinned projects
+
+- **Network Monitor** — network-log anomaly detection with Isolation Forest, Python, Flask, and PostgreSQL. [Repository](https://github.com/ahmedadil05/Network-monitor)
+- **Al-Marsam (المرسم)** — freelance bilingual booking and studio-management experience. [Live project](https://ahmedadil05.github.io/almarsam-landing/)
+- **BURGUNDY (بيرغندي)** — freelance bilingual storefront experience. [Instagram](https://www.instagram.com/burgundy974_/)
+- **EduSmart** — Scrum Master for a 10-person team; helped deliver the product prototype over four sprints.
+
+## More projects
+
+- **3D Anatomy Learning App** — interactive iOS anatomy exploration using named raycast targets.
+- **Dormitory Operations Platform** — in-progress concept for access, safety alerts, and facility workflows.
+- **Restaurant & Cafe Discovery** — concept for a saved-place list and transparent recommendations.
+
 ## Experience
 
-- **Full-Stack Developer, part-time** · Jan–Jul 2026 — built production backend and REST API features and contributed to full-stack product delivery.
+- **Full-Stack Developer, part-time** · Jan–Jul 2026 — built production backend and REST API features.
 - **Software Engineering Intern, MLOps** · Feb–Jun 2026 — contributed to AWS infrastructure, data pipelines, PostgreSQL schemas, and end-to-end ML workflows.
-- **Network Engineering Intern** · Jul–Sep 2024 — supported network configuration, planning, and deployment documentation.
-- **DevOps Intern** · Feb–Mar 2023 — worked on CI/CD, platform hardening, reporting, and workflow automation.
+- **Network Engineering Intern** · Jul–Sep 2024 — supported network configuration and deployment documentation.
+- **DevOps Intern** · Feb–Mar 2023 — contributed to CI/CD, platform hardening, reporting, and workflow automation.
 
-## Selected work
-
-- **Network Monitor** — personal network-log anomaly detection project using Isolation Forest, Python, Flask, and PostgreSQL. [Project repository](https://github.com/ahmedadil05/Network-monitor)
-- **Al-Marsam (المرسم)** — freelance bilingual booking experience for a Doha art workshop. [Visit the project](https://ahmedadil05.github.io/almarsam-landing/)
-- **BURGUNDY (بيرغندي)** — freelance digital storefront experience for a Doha apparel brand. [Visit Instagram](https://www.instagram.com/burgundy974_/)
-- **EduSmart** — education product concept delivered by a 10-person cross-functional Scrum team over four sprints.
-
-## Skills and certifications
+## Skills & certifications
 
 Python, Java, AWS, Docker, CI/CD, REST APIs, PostgreSQL, ML pipelines, and full-stack development. EnGenius ECNP, ECWP, ECNS, and ECSP; LinkedIn Learning coursework in project management and stakeholder communication.
 
