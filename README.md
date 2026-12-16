@@ -23,7 +23,7 @@ I build backend services and APIs, cloud infrastructure, data pipelines, and ML-
 
 ## Selected work
 
-- [Network Anomaly Detection](https://github.com/ahmedadil05) — Isolation Forest, NSL-KDD, Python, Flask, PostgreSQL, Docker, and a monitoring dashboard.
+- [Network Anomaly Detection](https://github.com/ahmedadil05/Network-monitor) — Isolation Forest, NSL-KDD, Python, Flask, PostgreSQL, Docker, and a monitoring dashboard.
 - [Al-Marsam](https://almarsam.qa) — freelance booking and payments platform for an art workshop studio; also [Instagram](https://www.instagram.com/almrsm.qatar).
 - [BURGUNDY](https://burgundy.com.qa) — freelance e-commerce and brand platform for a Doha boutique; [Instagram](https://instagram.com/burgundy974_).
 - **EduSmart** — education product concept delivered by a 10-person cross-functional Scrum team over four sprints.
