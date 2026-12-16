@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090d12">
+  <meta name="theme-color" content="#f5f5f7">
   <meta name="description" content="Ahmed Adil Badawi (AAB.) — software engineer building backend systems, cloud infrastructure, and useful digital products.">
   <title>Ahmed Adil Badawi (AAB.) — Software Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles-v3.css">
+  <link rel="stylesheet" href="styles-v4.css">
   <script defer src="https://cdn.jsdelivr.net/npm/p5@2.4.0/lib/p5.min.js"></script>
   <script defer src="p5-background.js"></script>
   <script type="importmap">
@@ -26,7 +26,6 @@
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
     <nav id="site-nav" class="nav" aria-label="Main navigation">
       <a href="#work">Work</a><a href="#lab">Lab</a><a href="#about">About</a><a href="#contact">Contact</a>
-      <a class="nav-github" href="https://github.com/ahmedadil05" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
     </nav>
   </header>
 
@@ -37,15 +36,14 @@
       <canvas id="hero-scene" aria-hidden="true"></canvas>
       <div class="hero-copy">
         <p class="eyebrow"><span class="pulse"></span> SOFTWARE ENGINEER · CLOUD & DATA</p>
-        <h1 id="hero-title">Ahmed Adil Badawi<br><span class="accent">(AAB.)</span></h1>
+        <h1 id="hero-title">Ahmed Adil Badawi <span class="accent">(AAB.)</span></h1>
         <p class="hero-subtitle">Building systems that make sense.</p>
         <p class="hero-intro">Software engineer focused on backend services, cloud infrastructure, and thoughtful digital products. I work across technical teams and freelance client projects.</p>
-        <div class="hero-actions"><a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="button button-quiet" href="mailto:badaw0840@gmail.com">Get in touch <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-actions"><a class="button button-primary" href="mailto:badaw0840@gmail.com">Get in touch <span aria-hidden="true">↗</span></a></div>
         <div class="hero-meta"><span>DOHA, QATAR</span><span>B.E. SOFTWARE ENGINEERING · GPA 3.16/4.00 · CERTIFICATE OF HONOR 2025–26</span></div>
       </div>
-      <div class="scene-label" aria-hidden="true"><span>01 / SIGNAL</span><span>DATA IN MOTION</span></div>
+      <div class="scene-label" aria-hidden="true"><span>p5.js · PARTICLE FIELD</span><span>DATA IN MOTION</span></div>
       <button class="motion-toggle" id="motion-toggle" type="button">Pause motion</button>
-      <a class="scroll-cue" href="#work" aria-label="Scroll to selected work"><span></span>SCROLL TO EXPLORE</a>
     </section>
 
     <section class="work section" id="work" aria-labelledby="work-title">
@@ -55,26 +53,26 @@
           <div class="project-index">01</div><div class="project-main"><div class="project-top"><h3>Network Monitor</h3><span class="project-type">PINNED · ML / DATA</span></div><p>A network-log anomaly detection and investigation tool built around Isolation Forest, with a Flask API and a PostgreSQL-backed monitoring dashboard.</p><div class="tags"><span>Python</span><span>Flask</span><span>Isolation Forest</span><span>PostgreSQL</span></div><section class="engineering-pov" aria-label="Software engineering perspective"><h4>Software engineering POV</h4><p>Separate ingestion, preprocessing, detection, and review so each stage can be tuned and tested independently. Surface context with every alert; a model score alone is not enough for an operator to act.</p></section></div><a class="project-link" href="https://github.com/ahmedadil05/Network-monitor" target="_blank" rel="noopener noreferrer" aria-label="View Network Monitor repository">↗</a>
         </article>
         <article class="project-card featured">
-          <div class="project-index">02</div><div class="project-main"><div class="project-top"><h3>Al-Marsam <span lang="ar" dir="rtl">المرسم</span></h3><span class="project-type">PINNED · FREELANCE</span></div><p>A bilingual booking and studio-management experience for a Doha art workshop, covering event discovery, seat reservations, tickets, and staff operations.</p><div class="tags"><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Arabic / English</span></div><section class="engineering-pov" aria-label="Software engineering perspective"><h4>Software engineering POV</h4><p>Seat inventory is the critical reliability boundary: hold seats atomically, expire unpaid holds, and issue verifiable tickets only after booking state is clear. Keep Arabic RTL and English LTR as first-class layout states.</p></section></div><a class="project-link" href="https://ahmedadil05.github.io/almarsam-landing/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Al-Marsam project">↗</a>
+          <div class="project-index">02</div><div class="project-main"><div class="project-top"><h3>Al-Marsam <span lang="ar" dir="rtl">المرسم</span></h3><span class="project-type">IN DEVELOPMENT · FREELANCE</span></div><p>A full bilingual website for a Doha art workshop, with a gallery, workshop booking, payment flow, and ticketing. The final submission is in development.</p><div class="tags"><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Booking &amp; payments</span><span>Arabic / English</span></div><section class="engineering-pov" aria-label="Software engineering perspective"><h4>Software engineering POV</h4><p>Keep booking, payment, and ticket states explicit: reserve seats safely, confirm only successful payments, and make the gallery and booking journey work in both Arabic RTL and English LTR.</p></section></div><a class="project-link" href="https://ahmedadil05.github.io/almarsam-landing/" target="_blank" rel="noopener noreferrer" aria-label="View the Al-Marsam preview">↗</a>
         </article>
         <article class="project-card featured">
-          <div class="project-index">03</div><div class="project-main"><div class="project-top"><h3>BURGUNDY <span lang="ar" dir="rtl">بيرغندي</span></h3><span class="project-type">PINNED · FREELANCE</span></div><p>A bilingual, mobile-first storefront experience for a Doha hand-painted apparel brand, bringing product storytelling and online shopping into one brand-led journey.</p><div class="tags"><span>E-commerce</span><span>Arabic / English</span><span>Mobile-first</span><span>Brand experience</span></div><section class="engineering-pov" aria-label="Software engineering perspective"><h4>Software engineering POV</h4><p>Keep catalog, inventory, checkout, and order management as clear boundaries. Validate prices and stock server-side, and treat RTL, accessibility, and small-screen checkout as core acceptance criteria.</p></section></div><a class="project-link" href="https://www.instagram.com/burgundy974_/" target="_blank" rel="noopener noreferrer" aria-label="Visit the BURGUNDY brand on Instagram">↗</a>
+          <div class="project-index">03</div><div class="project-main"><div class="project-top"><h3>BURGUNDY <span lang="ar" dir="rtl">بيرغندي</span></h3><span class="project-type">PINNED · FREELANCE</span></div><p>For the Doha apparel brand, I built the customer storefront plus a full CRM and EDR system for the owner’s business operations.</p><div class="tags"><span>CRM</span><span>EDR</span><span>Owner operations</span><span>Arabic / English</span></div><section class="engineering-pov" aria-label="Software engineering perspective"><h4>Software engineering POV</h4><p>Treat the owner tools as a separate operations system: keep customer and business records structured, protect access, and make important changes traceable while the storefront stays simple for shoppers.</p></section></div><a class="project-link" href="https://www.instagram.com/burgundy974_/" target="_blank" rel="noopener noreferrer" aria-label="Visit the BURGUNDY brand on Instagram">↗</a>
         </article>
         <article class="project-card featured">
           <div class="project-index">04</div><div class="project-main"><div class="project-top"><h3>EduSmart</h3><span class="project-type">PINNED · TEAM PROJECT</span></div><p>An education product prototype shaped by a 10-person cross-functional team. I served as Scrum Master and helped the team deliver a UI/UX prototype over four sprints.</p><div class="tags"><span>Agile / Scrum</span><span>Product design</span><span>Team of 10</span><span>Four sprints</span></div><section class="engineering-pov" aria-label="Software engineering perspective"><h4>Software engineering POV</h4><p>For a cross-functional team, a shared backlog and testable acceptance criteria keep design and implementation aligned. Short sprint demos expose workflow gaps before they become expensive rework.</p></section></div>
         </article>
       </div>
       <details class="more-projects" id="more-projects">
-        <summary>Explore 3 more projects <span aria-hidden="true">＋</span></summary>
+        <summary>More projects <span aria-hidden="true">＋</span></summary>
         <div class="project-list more-project-list">
           <article class="project-card">
-            <div class="project-index">05</div><div class="project-main"><div class="project-top"><h3>3D Anatomy Learning App</h3><span class="project-type">COMPLETED · IOS</span></div><p>An interactive anatomy learning experience where learners tap a 3D skeleton to explore individual structures.</p><div class="tags"><span>iOS</span><span>3D / GLB</span><span>Raycasting</span></div><details class="project-pov"><summary>About &amp; software engineering POV</summary><p>Separate the visual model from named, invisible hit meshes so a merged render asset can stay efficient while tap targets still map to individual structures.</p></details></div>
+            <div class="project-index">05</div><div class="project-main"><div class="project-top"><h3>3D Anatomy Learning App</h3><span class="project-type">COMPLETED · iOS</span></div><p>Tap a 3D skeleton to explore anatomy.</p><details class="project-pov"><summary>About &amp; engineering POV</summary><p>Keep the render model efficient while named invisible hit areas map taps to individual structures.</p></details></div>
           </article>
           <article class="project-card">
-            <div class="project-index">06</div><div class="project-main"><div class="project-top"><h3>Dormitory Operations Platform</h3><span class="project-type">IN PROGRESS</span></div><p>A concept for coordinating access, Wi-Fi, safety alerts, and routine dorm operations in one system.</p><div class="tags"><span>IoT</span><span>Access control</span><span>Automation</span></div><details class="project-pov"><summary>About &amp; software engineering POV</summary><p>Model access permissions and alert ownership explicitly. Safety-critical events need a clear audit trail, resilient delivery, and a manual fallback when a sensor or network connection fails.</p></details></div>
+            <div class="project-index">06</div><div class="project-main"><div class="project-top"><h3>Dormitory Operations Platform</h3><span class="project-type">IN PROGRESS</span></div><p>One system for access, Wi-Fi, safety alerts, and dorm operations.</p><details class="project-pov"><summary>About &amp; engineering POV</summary><p>Track access permissions and alert ownership, with an audit trail and manual fallback for sensor or network failures.</p></details></div>
           </article>
           <article class="project-card">
-            <div class="project-index">07</div><div class="project-main"><div class="project-top"><h3>Restaurant &amp; Cafe Discovery</h3><span class="project-type">CONCEPT</span></div><p>A personal place list with ratings and a lightweight “help me decide” recommendation flow.</p><div class="tags"><span>Mobile</span><span>Geolocation</span><span>Recommendations</span></div><details class="project-pov"><summary>About &amp; software engineering POV</summary><p>Start with transparent ranking from saved preferences and distance. Make location optional, explain why a place was suggested, and offer a useful result when external place data is unavailable.</p></details></div>
+            <div class="project-index">07</div><div class="project-main"><div class="project-top"><h3>Restaurant &amp; Cafe Discovery</h3><span class="project-type">CONCEPT</span></div><p>Save places and get lightweight recommendations.</p><details class="project-pov"><summary>About &amp; engineering POV</summary><p>Make location optional, rank results transparently, and show useful saved places when external data is unavailable.</p></details></div>
           </article>
         </div>
       </details>
@@ -94,13 +92,13 @@
     </section>
 
     <section class="about section" id="about" aria-labelledby="about-title">
-      <div class="about-copy reveal"><p class="eyebrow">A LITTLE ABOUT ME</p><h2 id="about-title">Curious by nature.<br><span class="accent">Practical by design.</span></h2><p>I’m a Software Engineering graduate of Üsküdar University (July 2026). My experience includes building production REST APIs, cloud infrastructure, data pipelines, PostgreSQL models, and end-to-end machine-learning workflows.</p><p>Alongside professional engineering work, I build digital products with freelance clients, including a bilingual booking experience for a creative workshop and an online storefront for a fashion brand. I value clear communication, thoughtful architecture, and software that makes everyday work easier.</p><a class="text-link" href="https://www.linkedin.com/in/ahmedadil-mohamed" target="_blank" rel="noopener noreferrer">More about my experience <span aria-hidden="true">↗</span></a></div>
+      <div class="about-copy reveal"><p class="eyebrow">A LITTLE ABOUT ME</p><h2 id="about-title">Curious by nature.<br><span class="accent">Practical by design.</span></h2><p>I’m a Software Engineering graduate of Üsküdar University (July 2026). My experience includes building production REST APIs, cloud infrastructure, data pipelines, PostgreSQL models, and end-to-end machine-learning workflows.</p><p>Alongside professional engineering work, I build digital products with freelance clients, including a full bilingual booking website and an owner-focused operations system. I value clear communication, thoughtful architecture, and software that makes everyday work easier.</p></div>
       <div class="skill-panel reveal"><p class="eyebrow">HOW I WORK</p><div class="skill-row"><span>Cloud & infrastructure</span><div class="skill-tags"><b>AWS</b><b>Docker</b><b>CI/CD</b><b>Bedrock</b></div></div><div class="skill-row"><span>Backend & data</span><div class="skill-tags"><b>Python</b><b>Java</b><b>REST APIs</b><b>PostgreSQL</b></div></div><div class="skill-row"><span>Product & client delivery</span><div class="skill-tags"><b>TypeScript</b><b>React</b><b>Arabic / English UX</b></div></div><p class="skill-caption">Arabic · English · Turkish<br>EnGenius ECNP · ECWP · ECNS · ECSP<br>GPA 3.16/4.00 · Certificate of Honor 2025–26</p></div>
     </section>
 
-    <section class="contact section" id="contact" aria-labelledby="contact-title"><div class="contact-inner reveal"><p class="eyebrow">HAVE A GOOD PROBLEM?</p><h2 id="contact-title">Let’s build something<br><span class="accent">thoughtful.</span></h2><a class="button button-primary" href="mailto:badaw0840@gmail.com">Say hello <span aria-hidden="true">↗</span></a><div class="contact-links"><a href="https://github.com/ahmedadil05" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/ahmedadil-mohamed" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:badaw0840@gmail.com">Email</a></div></div></section>
+    <section class="contact section" id="contact" aria-labelledby="contact-title"><div class="contact-inner reveal"><p class="eyebrow">HAVE A GOOD PROBLEM?</p><h2 id="contact-title">Let’s build something<br><span class="accent">thoughtful.</span></h2><div class="contact-links"><a href="https://github.com/ahmedadil05" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/ahmedadil-mohamed" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></div></section>
   </main>
-  <footer><a class="wordmark" href="#home" aria-label="Ahmed Adil Badawi, back to top">AAB<span>.</span></a><span>Designed & built with care · <span id="year"></span></span><a href="#home">Back to top ↑</a></footer>
+  <footer><span class="footer-mark">AAB<span>.</span></span><span>Designed & built with care · <span id="year"></span></span></footer>
   <script defer src="game.js"></script>
 </body>
 </html>
