@@ -19,18 +19,18 @@ if (!canvas || reduceMotion.matches) {
 
   const wire = new THREE.Mesh(
     new THREE.IcosahedronGeometry(1.75, 2),
-    new THREE.MeshBasicMaterial({ color: 0x83dfc0, wireframe: true, transparent: true, opacity: 0.23 })
+    new THREE.MeshBasicMaterial({ color: 0x3164e8, wireframe: true, transparent: true, opacity: 0.18 })
   );
   group.add(wire);
 
   const core = new THREE.Mesh(
     new THREE.IcosahedronGeometry(1.38, 3),
-    new THREE.MeshBasicMaterial({ color: 0x152a2b, wireframe: true, transparent: true, opacity: 0.32 })
+    new THREE.MeshBasicMaterial({ color: 0x10223c, wireframe: true, transparent: true, opacity: 0.3 })
   );
   group.add(core);
 
   const nodes = new THREE.Group();
-  const material = new THREE.MeshBasicMaterial({ color: 0xa2f4d2 });
+  const material = new THREE.MeshBasicMaterial({ color: 0x8caaff });
   for (let i = 0; i < 36; i++) {
     const point = new THREE.Vector3().randomDirection().multiplyScalar(1.48 + Math.random() * 0.35);
     const dot = new THREE.Mesh(new THREE.SphereGeometry(i % 6 === 0 ? 0.035 : 0.018, 8, 8), material);
@@ -39,7 +39,7 @@ if (!canvas || reduceMotion.matches) {
   }
   group.add(nodes);
 
-  const ringMaterial = new THREE.MeshBasicMaterial({ color: 0x559f9a, transparent: true, opacity: 0.36, side: THREE.DoubleSide });
+  const ringMaterial = new THREE.MeshBasicMaterial({ color: 0x3164e8, transparent: true, opacity: 0.24, side: THREE.DoubleSide });
   const ring = new THREE.Mesh(new THREE.TorusGeometry(2.05, 0.004, 4, 180), ringMaterial);
   ring.rotation.set(0.7, 0.18, 0.2);
   group.add(ring);
@@ -52,7 +52,7 @@ if (!canvas || reduceMotion.matches) {
     positions[i + 2] = (Math.random() - 0.5) * 4;
   }
   starsGeometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
-  scene.add(new THREE.Points(starsGeometry, new THREE.PointsMaterial({ color: 0x93cdbd, size: 0.012, transparent: true, opacity: 0.45 })));
+  scene.add(new THREE.Points(starsGeometry, new THREE.PointsMaterial({ color: 0x8caaff, size: 0.012, transparent: true, opacity: 0.5 })));
 
   const pointer = { x: 0, y: 0 };
   let width = 0;
