@@ -59,6 +59,7 @@ if (!canvas || reduceMotion.matches) {
   let height = 0;
   let frame = 0;
   let visible = true;
+  let userPaused = false;
   const resize = () => {
     const bounds = canvas.getBoundingClientRect();
     width = bounds.width;
@@ -75,15 +76,19 @@ if (!canvas || reduceMotion.matches) {
     pointer.y = (event.clientY / window.innerHeight - 0.5) * 0.16;
   };
   const draw = time => {
-    if (!visible || document.hidden || reduceMotion.matches) return;
+    if (!visible || document.hidden || reduceMotion.matches || userPaused) { frame = 0; return; }
     group.rotation.y = time * 0.00008 + pointer.x;
     group.rotation.x = Math.sin(time * 0.00012) * 0.08 + pointer.y;
     ring.rotation.z = time * 0.000035;
     renderer.render(scene, camera);
     frame = requestAnimationFrame(draw);
   };
-  const start = () => { if (!frame && visible && !document.hidden) frame = requestAnimationFrame(draw); };
+  const start = () => { if (!frame && visible && !document.hidden && !reduceMotion.matches && !userPaused) frame = requestAnimationFrame(draw); };
   const stop = () => { cancelAnimationFrame(frame); frame = 0; };
+  window.addEventListener('portfolio-motion-change', event => {
+    userPaused = Boolean(event.detail?.paused);
+    userPaused ? stop() : start();
+  });
   const visibility = new IntersectionObserver(entries => {
     visible = entries[0].isIntersecting;
     visible ? start() : stop();
