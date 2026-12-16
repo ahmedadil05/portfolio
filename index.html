@@ -1,403 +1,83 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ahmed Adil B. Mohamed — Software Engineer</title>
-<meta name="description" content="Portfolio of Ahmed Adil B. Mohamed — software engineer focused on Python, cloud systems, MLOps, and full-stack development.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%E2%98%81%EF%B8%8F%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Sora:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d12">
+  <meta name="description" content="Ahmed Adil B. Mohamed — software engineer focused on backend systems, cloud infrastructure, machine learning, and full-stack development.">
+  <title>Ahmed Adil B. Mohamed — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}
+  </script>
+  <script type="module" src="scene.js"></script>
+  <script defer src="site.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="Ahmed Adil B. Mohamed, home">AA<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="site-nav" class="nav" aria-label="Main navigation">
+      <a href="#work">Work</a><a href="#lab">Lab</a><a href="#about">About</a><a href="#contact">Contact</a>
+      <a class="nav-github" href="https://github.com/ahmedadil05" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+  </header>
 
-<!-- =====================================================================
-     HOW TO EDIT THIS PAGE
-     - Full instructions: see README.md in this folder.
-     - Text content: edit the HTML directly below (each section is
-       labelled with an EDIT comment).
-     - Photo: add a file named assets/profile.jpg (any photo works —
-       nothing else needs to change).
-     - Colors / background: see styles.css, section "1. COLORS & BACKGROUND".
-     ===================================================================== -->
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <canvas id="hero-scene" aria-hidden="true"></canvas>
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> SOFTWARE ENGINEER · CLOUD & DATA</p>
+        <h1 id="hero-title">Building systems<br>that <span class="accent">make sense.</span></h1>
+        <p class="hero-intro">My work spans cloud infrastructure and full-stack product delivery. I also partner with brands and creative businesses to build useful digital experiences for their customers.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="button button-quiet" href="mailto:badaw0840@gmail.com">Get in touch <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-meta"><span>DOHA, QATAR</span><span>B.E. SOFTWARE ENGINEERING · GPA 3.16/4.00 · CERTIFICATE OF HONOR 2025–26</span></div>
+      </div>
+      <div class="scene-label" aria-hidden="true"><span>01 / SIGNAL</span><span>DATA IN MOTION</span></div>
+      <a class="scroll-cue" href="#work" aria-label="Scroll to selected work"><span></span>SCROLL TO EXPLORE</a>
+    </section>
 
-<nav class="nav">
-  <div class="wrap nav-row">
-    <a class="brand" href="#top"><span class="brand-dot" aria-hidden="true"></span>Ahmed Adil</a>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#certifications">Certifications</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark/light mode">🌙</button>
-  </div>
-</nav>
+    <section class="work section" id="work" aria-labelledby="work-title">
+      <div class="section-head reveal"><div><p class="eyebrow">SELECTED WORK / 2024—26</p><h2 id="work-title">Projects with a purpose.</h2></div><p class="section-note">A few systems I’ve designed, built, and learned from.</p></div>
+      <div class="project-list">
+        <article class="project-card reveal">
+          <div class="project-index">01</div><div class="project-main"><div class="project-top"><h3>Network Monitor</h3><span class="project-type">DATA · SECURITY</span></div><p>An anomaly detection and investigation platform for network logs, combining machine learning with a role-aware monitoring dashboard.</p><div class="tags"><span>Python</span><span>Flask</span><span>Isolation Forest</span><span>PostgreSQL</span></div></div><a class="project-link" href="https://github.com/ahmedadil05/Network-monitor" target="_blank" rel="noopener noreferrer" aria-label="View Network Monitor repository">↗</a>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-index">02</div><div class="project-main"><div class="project-top"><h3>Almarsam <span lang="ar" dir="rtl">المرسم</span></h3><span class="project-type">FREELANCE · BOOKING</span></div><p>A bilingual booking experience for a Doha art workshop, pairing an Arabic and English customer journey with practical event management tools.</p><div class="tags"><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Arabic / English</span></div></div><a class="project-link" href="https://ahmedadil05.github.io/almarsam-landing/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Almarsam project">↗</a>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-index">03</div><div class="project-main"><div class="project-top"><h3>BURGUNDY <span lang="ar" dir="rtl">بيرغندي</span></h3><span class="project-type">FREELANCE · BRAND COMMERCE</span></div><p>A mobile-first digital storefront experience for a Doha hand-painted apparel brand, with bilingual presentation and a considered online shopping journey.</p><div class="tags"><span>E-commerce</span><span>Arabic / English</span><span>Mobile-first</span><span>Brand experience</span></div></div><a class="project-link" href="https://www.instagram.com/burgundy974_/" target="_blank" rel="noopener noreferrer" aria-label="Visit the BURGUNDY brand on Instagram">↗</a>
+        </article>
+      </div>
+    </section>
 
-<div id="top" class="wrap hero">
-  <div>
-    <!-- EDIT: photo + name/title -->
-    <div class="avatar-row">
-      <img class="avatar" id="avatar" src="assets/profile.jpg" alt="Photo of Ahmed Adil B. Mohamed"
-           onerror="this.style.display='none'; document.getElementById('avatar-fallback').style.display='flex';">
-      <div class="avatar-fallback" id="avatar-fallback">AM</div>
-      <div class="avatar-meta">
-        <b>Ahmed Adil B. Mohamed</b>
-        Doha, Qatar
+    <section class="lab section" id="lab" aria-labelledby="lab-title">
+      <div class="lab-shell reveal">
+        <div class="lab-copy"><p class="eyebrow">A SMALL INTERACTIVE DEMO</p><h2 id="lab-title">Can you spot<br><span class="accent">the anomaly?</span></h2><p>Choose the network event that looks most unusual. This is a tiny illustrative challenge—not a live security tool.</p><p class="lab-progress" id="lab-progress">Round 1 of 3</p></div>
+        <div class="game-card" id="anomaly-game">
+          <div class="game-top"><span>TRAFFIC SNAPSHOT</span><span class="game-dot"></span></div>
+          <div class="event-list" id="event-list" role="group" aria-label="Choose the unusual network event"></div>
+          <p class="game-feedback" id="game-feedback" aria-live="polite">Select one event to make your call.</p>
+          <button class="game-next" id="game-next" type="button" hidden>Next round <span aria-hidden="true">→</span></button>
+          <button class="game-next" id="game-restart" type="button" hidden>Play again <span aria-hidden="true">↻</span></button>
+        </div>
       </div>
-    </div>
+    </section>
 
-    <p class="eyebrow">Cloud &amp; MLOps Engineer</p>
-    <h1>Ahmed Adil<br>Mohamed<span class="accent">.</span></h1>
-    <p class="tagline">Software engineer building reliable backend services, cloud infrastructure, and machine-learning systems. I work across Python, Java, REST APIs, distributed systems, and full-stack product delivery.</p>
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="about-copy reveal"><p class="eyebrow">A LITTLE ABOUT ME</p><h2 id="about-title">Curious by nature.<br><span class="accent">Practical by design.</span></h2><p>I’m a Software Engineering graduate of Üsküdar University (July 2026). My experience includes building production REST APIs, cloud infrastructure, data pipelines, PostgreSQL models, and end-to-end machine-learning workflows.</p><p>Alongside professional engineering work, I build digital products with freelance clients, including a bilingual booking experience for a creative workshop and an online storefront for a fashion brand. I value clear communication, thoughtful architecture, and software that makes everyday work easier.</p><a class="text-link" href="https://www.linkedin.com/in/ahmedadil-mohamed" target="_blank" rel="noopener noreferrer">More about my experience <span aria-hidden="true">↗</span></a></div>
+      <div class="skill-panel reveal"><p class="eyebrow">HOW I WORK</p><div class="skill-row"><span>Cloud & infrastructure</span><div class="skill-tags"><b>AWS</b><b>Docker</b><b>CI/CD</b><b>Bedrock</b></div></div><div class="skill-row"><span>Backend & data</span><div class="skill-tags"><b>Python</b><b>Java</b><b>REST APIs</b><b>PostgreSQL</b></div></div><div class="skill-row"><span>Product & client delivery</span><div class="skill-tags"><b>TypeScript</b><b>React</b><b>Arabic / English UX</b></div></div><p class="skill-caption">Arabic · English · Turkish<br>EnGenius ECNP · ECWP · ECNS · ECSP<br>GPA 3.16/4.00 · Certificate of Honor 2025–26</p></div>
+    </section>
 
-    <!-- EDIT: buttons + links -->
-    <div class="cta-row">
-      <a class="btn btn-primary" href="mailto:badaw0840@gmail.com">Email me</a>
-      <a class="btn btn-ghost" href="https://www.linkedin.com/in/ahmedadil-mohamed" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn btn-ghost" href="https://github.com/ahmedadil05" target="_blank" rel="noopener">GitHub</a>
-    </div>
-    <div class="stat-strip">
-      <span class="chip">B.S. Software Engineering — Jul 2026</span>
-      <span class="chip">Doha, Qatar</span>
-      <span class="chip">AR · EN · TR</span>
-      <span class="chip">Certificate of Honor · 2025–26</span>
-      <span class="chip">GPA 3.16 / 4.00</span>
-    </div>
-  </div>
-
-  <div class="signal-card" aria-hidden="false">
-    <p class="eyebrow">signal / anomaly</p>
-    <svg viewBox="0 0 360 180" role="img" aria-label="Line chart of a stable signal with one detected anomaly spike highlighted">
-      <line x1="0" y1="140" x2="360" y2="140" stroke="#2b3766" stroke-width="1"/>
-      <line x1="0" y1="90" x2="360" y2="90" stroke="#232e52" stroke-width="1" stroke-dasharray="2 4"/>
-      <path class="path-draw" d="M0,120 C20,110 40,130 60,118 C80,108 100,124 120,116 C140,110 155,60 168,40 C178,25 186,26 196,52 C205,74 214,112 232,118 C252,124 270,110 290,118 C310,126 330,112 360,120"
-        fill="none" stroke="#2fd8cb" stroke-width="3" stroke-linecap="round"/>
-      <circle cx="182" cy="33" r="6" fill="#ff9a44"/>
-      <circle cx="182" cy="33" r="11" fill="none" stroke="#ff9a44" stroke-width="1.5" opacity="0.6"/>
-      <text x="196" y="30" fill="#ff9a44" font-family="IBM Plex Mono, monospace" font-size="11">anomaly · t=182</text>
-    </svg>
-    <div class="signal-legend">
-      <span><span class="legend-dot" style="background:#2fd8cb"></span>baseline traffic</span>
-      <span><span class="legend-dot" style="background:#ff9a44"></span>flagged by Isolation Forest</span>
-    </div>
-  </div>
-</div>
-
-<!-- EDIT: About text + quick facts -->
-<section id="about">
-  <div class="wrap about-grid">
-    <div>
-      <p class="eyebrow">About</p>
-      <h2 style="margin-top:10px;">Engineer first, cloud-native by choice</h2>
-      <p style="margin-top:16px;">I'm a Software Engineering graduate of Üsküdar University with hands-on experience building production backend services, cloud infrastructure, data pipelines, and full-stack features. My work has included Python REST APIs, AWS infrastructure, PostgreSQL data models, and end-to-end machine-learning workflows.</p>
-      <p>My graduation project explored network anomaly detection with Isolation Forest and the NSL-KDD dataset, delivered with a Python/Flask application, PostgreSQL, and a monitoring dashboard. I’m interested in practical ML systems and the cloud infrastructure that helps them run reliably.</p>
-      <p>I also lean hard on AI-assisted engineering — Claude Code, GitHub Copilot, Gemini CLI, and OpenCode are part of my regular workflow, not a novelty, and I ran a workshop on the space (Cursor, Windsurf, Zed, prompt engineering, a live Codex demo) for other engineers.</p>
-    </div>
-    <div class="facts">
-      <div class="fact">
-        <div class="fact-icon">🎓</div>
-        <div><b>Üsküdar University</b><span>B.E. Software Engineering — July 2026 · GPA 3.16/4.00 · Certificate of Honor 2025–26</span></div>
-      </div>
-      <div class="fact">
-        <div class="fact-icon">🌍</div>
-        <div><b>Based in Doha</b><span>Software engineering graduate focused on backend, cloud, and ML systems</span></div>
-      </div>
-      <div class="fact">
-        <div class="fact-icon">🗣️</div>
-        <div><b>Trilingual</b><span>Arabic, English, Turkish</span></div>
-      </div>
-      <div class="fact">
-        <div class="fact-icon">📶</div>
-        <div><b>Network-certified</b><span>EnGenius ECNP &amp; ECSP</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- EDIT: Experience — copy the .tl-item block to add another role -->
-<div class="band">
-<section id="experience">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Experience</h2>
-      <p class="eyebrow">2026</p>
-    </div>
-    <div class="timeline">
-      <div class="tl-item">
-        <div class="tl-rail"><div class="tl-dot"></div><div class="tl-line"></div></div>
-        <div class="tl-body">
-          <div class="tl-top">
-            <span class="tl-role">Software Engineering Intern</span>
-            
-            <span class="tl-date mono">Feb – Jun 2026</span>
-          </div>
-          <ul>
-            <li>Contributed to AWS infrastructure and data pipelines supporting machine-learning workflows.</li>
-            <li>Designed PostgreSQL schemas and storage patterns for reliable data access.</li>
-            <li>Collaborated with cross-functional stakeholders in an Agile engineering team.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-rail"><div class="tl-dot"></div><div class="tl-line"></div></div>
-        <div class="tl-body">
-          <div class="tl-top">
-            <span class="tl-role">Full-Stack Developer</span>
-            
-            <span class="tl-date mono">Jan – Jun 2026</span>
-          </div>
-          <ul>
-            <li>Built and maintained backend features and production REST API functionality.</li>
-            <li>Worked with a product team to deliver full-stack improvements in a production codebase.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-rail"><div class="tl-dot"></div><div class="tl-line"></div></div>
-        <div class="tl-body">
-          <div class="tl-top">
-            <span class="tl-role">Network Engineering Intern</span>
-            <span class="tl-date mono">Jul – Sep 2024</span>
-          </div>
-          <ul>
-            <li>Supported network configuration, planning, and deployment documentation for enterprise environments.</li>
-            <li>Completed EnGenius networking certifications across professional and solutions tracks.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-rail"><div class="tl-dot"></div><div class="tl-line"></div></div>
-        <div class="tl-body">
-          <div class="tl-top">
-            <span class="tl-role">DevOps Intern</span>
-            <span class="tl-date mono">Feb – Mar 2023</span>
-          </div>
-          <ul>
-            <li>Contributed to CI/CD workflows and platform hardening.</li>
-            <li>Built reporting and workflow automation with Power BI and Power Automate.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-</div>
-
-<!-- EDIT: Projects — copy a .proj-card block to add another project.
-     Add class "feature" to a card to make it span two columns. -->
-<section id="projects">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Projects</h2>
-      <p class="eyebrow">selected work</p>
-    </div>
-    <div class="proj-grid">
-
-      <div class="proj-card feature">
-        <div class="proj-top">
-          <span class="proj-title">Network Anomaly Detection &amp; Monitoring</span>
-          <span class="status done">Completed · graduation project</span>
-        </div>
-        <p>An AI-powered system that flags anomalous network traffic in real time, using an Isolation Forest model trained on the NSL-KDD dataset. Built end-to-end — data pipeline, model, and a full-stack monitoring dashboard — and supervised by Prof. Salim.</p>
-        <a class="proj-link" href="https://github.com/ahmedadil05/Network-monitor" target="_blank" rel="noopener">View project on GitHub ↗</a>
-        <div class="tag-row">
-          <span class="tag">Python</span><span class="tag">Isolation Forest</span><span class="tag">Flask</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span>
-        </div>
-      </div>
-
-      <div class="proj-card feature">
-        <div class="proj-top">
-          <span class="proj-title">Al-Marsam — Studio Booking &amp; Payments</span>
-          <span class="status-group">
-            <span class="status concept">Freelance</span>
-            <span class="status wip">In progress</span>
-          </span>
-        </div>
-        <p>A booking and payments platform for an art workshop studio in Doha, built with a warm, earthy brand direction. Handles workshop/event browsing, bookings, QAR/Apple Pay checkout, and an admin panel for the studio owner to manage bookings.</p>
-        <a class="proj-link" href="https://almarsam.qa" target="_blank" rel="noopener">Visit Al-Marsam ↗</a>
-        <a class="proj-link" href="https://www.instagram.com/almrsm.qatar" target="_blank" rel="noopener">Instagram — @almrsm.qatar ↗</a>
-        <div class="tag-row">
-          <span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Tailwind</span><span class="tag">Prisma / PostgreSQL</span><span class="tag">Tap Payments</span><span class="tag">AWS</span>
-        </div>
-      </div>
-
-      <div class="proj-card">
-        <div class="proj-top">
-          <span class="proj-title">BURGUNDY — Boutique E-commerce</span>
-          <span class="status concept">Freelance</span>
-        </div>
-        <p>An e-commerce and brand platform for a Doha boutique, with a bilingual Arabic and English experience, product discovery, and a visual identity built around understated luxury.</p>
-        <a class="proj-link" href="https://burgundy.com.qa" target="_blank" rel="noopener">Visit BURGUNDY ↗</a>
-        <div class="tag-row">
-          <span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">E-commerce</span><span class="tag">Arabic / English</span>
-        </div>
-      </div>
-
-      <div class="proj-card">
-        <div class="proj-top">
-          <span class="proj-title">Dormitory Management System</span>
-          <span class="status concept">In development</span>
-        </div>
-        <p>An access-control and operations platform for a student dormitory: fingerprint entry, Wi-Fi management, live hazard/door alerts, and automated PA announcements — designed first as a real case study, then as a sellable product.</p>
-        <div class="tag-row">
-          <span class="tag">Access control</span><span class="tag">IoT</span><span class="tag">Automation</span>
-        </div>
-      </div>
-
-      <div class="proj-card">
-        <div class="proj-top">
-          <span class="proj-title">3D Anatomy Learning App</span>
-          <span class="status done">Completed</span>
-        </div>
-        <p>An educational iOS app with an interactive 3D skeletal model — named picker meshes rendered invisible for raycasting, paired with a merged visual mesh in a single GLB, for precise tap-to-learn anatomy.</p>
-        <div class="tag-row">
-          <span class="tag">iOS</span><span class="tag">3D / GLB</span><span class="tag">Raycasting</span>
-        </div>
-      </div>
-
-      <div class="proj-card">
-        <div class="proj-top">
-          <span class="proj-title">Restaurant &amp; Cafe Discovery App</span>
-          <span class="status concept">Concept</span>
-        </div>
-        <p>A personal watchlist-style app for restaurants and cafes — save and rate places, get a "help me decide" recommendation blending your own list with third-party data. Feasibility-testing Doha as the first market.</p>
-        <div class="tag-row">
-          <span class="tag">Mobile</span><span class="tag">Geolocation</span><span class="tag">Recommendations</span>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- EDIT: Skills — add/remove <span class="pill"> items -->
-<div class="band">
-<section id="skills">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Skills</h2>
-    </div>
-    <div class="skill-groups">
-      <div>
-        <span class="skill-group-label">Cloud &amp; MLOps</span>
-        <div class="pill-row">
-          <span class="pill">AWS</span><span class="pill">SageMaker</span><span class="pill">Docker</span><span class="pill">CI/CD</span><span class="pill">Terraform (in progress)</span><span class="pill">ML pipelines</span>
-        </div>
-      </div>
-      <div>
-        <span class="skill-group-label">Full-Stack Development</span>
-        <div class="pill-row">
-          <span class="pill">Python</span><span class="pill">Flask</span><span class="pill">Next.js</span><span class="pill">TypeScript</span><span class="pill">PostgreSQL</span><span class="pill">Tailwind CSS</span>
-        </div>
-      </div>
-      <div>
-        <span class="skill-group-label">AI-Assisted Engineering</span>
-        <div class="pill-row">
-          <span class="pill">Claude Code</span><span class="pill">GitHub Copilot</span><span class="pill">Gemini CLI</span><span class="pill">OpenCode</span>
-        </div>
-      </div>
-      <div>
-        <span class="skill-group-label">Networking</span>
-        <div class="pill-row">
-          <span class="pill">EnGenius ECNP</span><span class="pill">EnGenius ECSP</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-</div>
-
-<!-- EDIT: Certifications — dot classes are "earned", "wip", or "planned" -->
-<section id="certifications">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Certifications</h2>
-    </div>
-    <div class="cert-row">
-      <div class="cert">
-        <div class="cert-top"><span class="cert-name">EnGenius ECNP</span><span class="dot earned"></span></div>
-        <span class="cert-sub">Certified Network Professional — earned</span>
-      </div>
-      <div class="cert">
-        <div class="cert-top"><span class="cert-name">EnGenius ECSP</span><span class="dot earned"></span></div>
-        <span class="cert-sub">Certified Solutions Professional — earned</span>
-      </div>
-      <div class="cert">
-        <div class="cert-top"><span class="cert-name">EnGenius ECWP</span><span class="dot earned"></span></div>
-        <span class="cert-sub">Certified Wireless Professional — earned</span>
-      </div>
-      <div class="cert">
-        <div class="cert-top"><span class="cert-name">EnGenius ECNS</span><span class="dot earned"></span></div>
-        <span class="cert-sub">Certified Network Security — earned</span>
-      </div>
-      <div class="cert">
-        <div class="cert-top"><span class="cert-name">Project Management Foundations</span><span class="dot earned"></span></div>
-        <span class="cert-sub">LinkedIn Learning · stakeholder communication</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- EDIT: Contact links + form target address (also see script.js) -->
-<div class="band">
-<section id="contact">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Let's talk</h2>
-      <p class="eyebrow">open to software engineering roles</p>
-    </div>
-    <div class="contact-grid">
-      <div class="contact-links">
-        <a class="clink" href="mailto:badaw0840@gmail.com">
-          <span>Email<br><small>badaw0840@gmail.com</small></span>
-          <span class="arrow">→</span>
-        </a>
-                <a class="clink" href="https://www.linkedin.com/in/ahmedadil-mohamed" target="_blank" rel="noopener">
-          <span>LinkedIn<br><small>linkedin.com/in/ahmedadil-mohamed</small></span>
-          <span class="arrow">→</span>
-        </a>
-        <a class="clink" href="https://github.com/ahmedadil05" target="_blank" rel="noopener">
-          <span>GitHub<br><small>github.com/ahmedadil05</small></span>
-          <span class="arrow">→</span>
-        </a>
-      </div>
-
-      <form class="card-form" id="contact-form">
-        <div class="field">
-          <label for="cf-name">Name</label>
-          <input id="cf-name" name="name" type="text" required autocomplete="name" placeholder="Your name">
-        </div>
-        <div class="field">
-          <label for="cf-email">Your email</label>
-          <input id="cf-email" name="email" type="email" required autocomplete="email" placeholder="you@company.com">
-        </div>
-        <div class="field">
-          <label for="cf-message">Message</label>
-          <textarea id="cf-message" name="message" required placeholder="Role, company, or what you'd like to discuss"></textarea>
-        </div>
-        <div class="submit-row">
-          <button type="submit" class="btn btn-primary">Send message</button>
-          <span class="form-status" id="cf-status"></span>
-        </div>
-        <p class="form-note">This opens your email app with the message pre-filled — nothing is sent automatically.</p>
-      </form>
-    </div>
-  </div>
-</section>
-</div>
-
-<footer>
-  <div class="wrap foot-row">
-    <span>© 2026 Ahmed Adil B. Mohamed</span>
-    <span><a href="#top">Back to top ↑</a></span>
-  </div>
-</footer>
-
-<script src="script.js"></script>
+    <section class="contact section" id="contact" aria-labelledby="contact-title"><div class="contact-inner reveal"><p class="eyebrow">HAVE A GOOD PROBLEM?</p><h2 id="contact-title">Let’s build something<br><span class="accent">thoughtful.</span></h2><a class="button button-primary" href="mailto:badaw0840@gmail.com">Say hello <span aria-hidden="true">↗</span></a><div class="contact-links"><a href="https://github.com/ahmedadil05" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/ahmedadil-mohamed" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:badaw0840@gmail.com">Email</a></div></div></section>
+  </main>
+  <footer><a class="wordmark" href="#home">AA<span>.</span></a><span>Designed & built with care · <span id="year"></span></span><a href="#home">Back to top ↑</a></footer>
+  <script defer src="game.js"></script>
 </body>
 </html>
