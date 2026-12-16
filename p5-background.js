@@ -58,14 +58,14 @@ if (host && window.p5) {
           const b = particles[j];
           const d = p.dist(a.x, a.y, b.x, b.y);
           if (d < 112) {
-            p.stroke(119, 184, 255, p.map(d, 0, 112, 34, 0));
-            p.strokeWeight(0.7);
+            p.stroke(0, 113, 227, p.map(d, 0, 112, 88, 0));
+            p.strokeWeight(0.85);
             p.line(a.x, a.y, b.x, b.y);
           }
         }
         p.noStroke();
-        p.fill(142, 227, 194, 72 + 35 * Math.sin(t * 2 + a.phase));
-        p.circle(a.x, a.y, i % 7 === 0 ? 2.8 : 1.6);
+        p.fill(0, 113, 227, 130 + 65 * Math.sin(t * 2 + a.phase));
+        p.circle(a.x, a.y, i % 7 === 0 ? 4 : 2.5);
       }
     };
 
