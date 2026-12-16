@@ -1,48 +1,41 @@
-# Ahmed Adil Mohamed — Portfolio Site
+# Ahmed Adil B. Mohamed — Portfolio
 
-A plain HTML/CSS/JS site — no build step, no framework, no cost. Three files do all the work:
+Personal portfolio for my work in software engineering, cloud infrastructure, machine learning, and full-stack product development.
 
-- `index.html` — all the content (text, links, sections)
-- `styles.css` — all the visual styling (colors, fonts, layout)
-- `script.js` — the contact form behavior
+**Live site:** [ahmedadil05.github.io/portfolio](https://ahmedadil05.github.io/portfolio/) · **GitHub:** [@ahmedadil05](https://github.com/ahmedadil05) · **LinkedIn:** [ahmedadil-mohamed](https://www.linkedin.com/in/ahmedadil-mohamed)
 
-## Deploy it for free (GitHub Pages — recommended)
+## Profile
 
-You already have a GitHub account (`github.com/ahmedadil05`), so this is the fastest free option and gives you a URL like `ahmedadil05.github.io/portfolio`. No command line needed — everything below happens in the browser.
+Software Engineering graduate of Üsküdar University (July 2026), based in Doha, Qatar. GPA: **3.16/4.00**; received a **Certificate of Honor (2025–26)**. Trilingual in Arabic, English, and Turkish.
 
-1. Go to [github.com/new](https://github.com/new) and create a new repository named `portfolio` (public, no README/license needed — you already have these files).
-2. On the new repo's page, click **"uploading an existing file"** (or drag-and-drop) and upload `index.html`, `styles.css`, and `script.js` (and your `assets` folder with your photo, once you add one). Commit the upload.
-3. Go to the repo's **Settings → Pages**.
-4. Under "Build and deployment", set **Source** to "Deploy from a branch", pick branch **main** and folder **/ (root)**, then **Save**.
-5. Wait about a minute, then refresh — GitHub shows your live URL at the top of that page (something like `https://ahmedadil05.github.io/portfolio/`).
+I build backend services and APIs, cloud infrastructure, data pipelines, and ML-enabled applications. My experience spans Python, Java, AWS, PostgreSQL, REST APIs, Docker, CI/CD, and full-stack development.
 
-To update the site later: edit the files (on GitHub.com directly — click a file, then the pencil/edit icon — or re-upload changed files), commit, and the live site updates automatically within a minute or two.
+## Selected experience
 
-## Alternative: Netlify Drop (no account, drag-and-drop)
+- **Full-Stack Developer, part-time** · Jan–Jul 2026  
+  Built production backend and REST API features and contributed to full-stack product delivery.
+- **Software Engineering Intern, MLOps** · Feb–Jun 2026  
+  Contributed to AWS infrastructure, data pipelines, PostgreSQL data models, and end-to-end ML workflows.
+- **Network Engineering Intern** · Jul–Sep 2024  
+  Supported network configuration, planning, and deployment documentation.
+- **DevOps Intern** · Feb–Mar 2023  
+  Worked on CI/CD, platform hardening, reporting, and workflow automation.
 
-1. Go to [app.netlify.com/drop](https://app.netlify.com/drop).
-2. Drag the whole `ahmed-portfolio-site` folder onto the page.
-3. Netlify gives you a live URL immediately, free, no signup required (create a free account if you want to keep the site and update it later instead of it being temporary).
+## Selected work
 
-## Alternative: Vercel
+- [Network Anomaly Detection](https://github.com/ahmedadil05) — Isolation Forest, NSL-KDD, Python, Flask, PostgreSQL, Docker, and a monitoring dashboard.
+- [Al-Marsam](https://almarsam.qa) — freelance booking and payments platform for an art workshop studio; also [Instagram](https://www.instagram.com/almrsm.qatar).
+- [BURGUNDY](https://burgundy.com.qa) — freelance e-commerce and brand platform for a Doha boutique; [Instagram](https://instagram.com/burgundy974_).
+- **EduSmart** — education product concept delivered by a 10-person cross-functional Scrum team over four sprints.
 
-Import the same GitHub repo at [vercel.com/new](https://vercel.com/new) (free tier, connects with your GitHub login) — it deploys automatically and redeploys every time you push a change.
+## Certifications
 
----
+EnGenius ECNP, ECWP, ECNS, and ECSP; LinkedIn Learning coursework in project management and stakeholder communication.
 
-## How to edit things
+## Site files
 
-### Add or change your photo
-Add an image file to an `assets` folder next to `index.html` and name it exactly `profile.jpg` (any photo works — it just needs that filename). Until you add one, the site shows a colored "AM" avatar instead — nothing looks broken either way. Want a different filename or a `.png`? Change the `src="assets/profile.jpg"` in `index.html`'s `<img class="avatar" ...>` tag to match.
+- `index.html` — portfolio content and page structure
+- `styles.css` — responsive layout, colors, and typography
+- `script.js` — theme toggle and contact form behavior
 
-### Change the background / colors
-Open `styles.css` and look at the top section labeled `1. COLORS & BACKGROUND` (inside the `:root { ... }` block). Every color on the site is defined once there as a variable — change a hex value and it updates everywhere that color is used. There's also a commented example showing how to swap the flat background for a gradient or a photo.
-
-### Add/edit text (About, Experience, Projects, Skills, Certifications, Contact)
-Open `index.html` — each section is wrapped in an HTML comment like `<!-- EDIT: Projects — ... -->` telling you what's safe to change and how to duplicate a block (e.g. copy one `.proj-card` to add another project card, or one `.tl-item` to add another job).
-
-### Change where the contact form goes
-It currently opens the visitor's email app addressed to `badaw0840@gmail.com`. To change that address, edit the `toAddress` line near the top of `script.js`.
-
-### Custom domain (optional, usually a small paid cost)
-GitHub Pages, Netlify, and Vercel all support pointing a custom domain (like `ahmedadil.dev`) at your free-hosted site — the hosting stays free, only the domain name itself costs money if you want one instead of the default `*.github.io` / `*.netlify.app` URL.
+The site is a static HTML/CSS/JavaScript project and is deployed with GitHub Pages from the repository root.
