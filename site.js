@@ -29,3 +29,21 @@ if ('IntersectionObserver' in window && !reduceMotion.matches) {
 } else {
   revealTargets.forEach(el => el.classList.add('is-visible'));
 }
+
+const motionButton = document.querySelector('#motion-toggle');
+const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+window.portfolioMotionPaused = false;
+if (motionButton) {
+  motionButton.hidden = motionPreference.matches;
+  motionButton.addEventListener('click', () => {
+    window.portfolioMotionPaused = !window.portfolioMotionPaused;
+    motionButton.textContent = window.portfolioMotionPaused ? 'Resume motion' : 'Pause motion';
+    window.dispatchEvent(new CustomEvent('portfolio-motion-change', { detail: { paused: window.portfolioMotionPaused } }));
+  });
+  motionPreference.addEventListener('change', event => {
+    motionButton.hidden = event.matches;
+    if (event.matches && !window.portfolioMotionPaused) {
+      window.dispatchEvent(new CustomEvent('portfolio-motion-change', { detail: { paused: false } }));
+    }
+  });
+}
